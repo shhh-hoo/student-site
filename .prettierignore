@@ -17,3 +17,4 @@ artifacts
 
 # large data or source packs if present
 content-source/code-assets/**/data/**
+.tmp/

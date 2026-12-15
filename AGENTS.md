@@ -1,12 +1,14 @@
 # AGENTS.md
 
+For task intake, verification and independent review, follow [the development workflow](docs/WORKFLOW.md). Report blocked checks separately.
+
 ## Design system
 
 Before making any student-facing UI changes, read these files in order:
 
-1. `docs/design/LOCKED-DESIGN-SYSTEM.md`
-2. `docs/design/visual-preview-guide.html`
-3. `docs/design/style-guide.md`
+1. `design/LOCKED-DESIGN-SYSTEM.md`
+2. `design/visual-preview-guide.html`
+3. `design/style-guide.md`
 
 These files are the current source of truth for the visual system.
 Do not treat the current site implementation as the final visual target if it conflicts with them.
@@ -47,9 +49,9 @@ Do not change the content workflow unless explicitly requested.
 
 Use these files as the binding design baseline, in this order:
 
-1. `docs/design/LOCKED-DESIGN-SYSTEM.md`
-2. `docs/design/visual-preview-guide.html`
-3. `docs/design/style-guide.md`
+1. `design/LOCKED-DESIGN-SYSTEM.md`
+2. `design/visual-preview-guide.html`
+3. `design/style-guide.md`
 
 Historical composition references only:
 

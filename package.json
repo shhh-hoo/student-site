@@ -7,9 +7,15 @@
     "compile:mechanism-tests": "tsc -p tsconfig.test.json",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "test": "npm run test:mechanisms",
+    "test": "npm run test:mechanisms && npm run test:memory && npm run test:catalog",
     "test:mechanisms": "npm run compile:mechanism-tests && node .tmp/benzene-nitration-tests/scripts/test-benzene-nitration-demo.js",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test:memory": "node --test scripts/test-memorisation-active-blank-state.mjs scripts/test-memorisation-answer-feedback.mjs scripts/test-memorisation-learning-state-id.mjs scripts/test-memorisation-learning-state.mjs scripts/test-memorisation-legacy-progress-safety.mjs scripts/test-memorisation-matcher.mjs",
+    "test:catalog": "node scripts/check-catalog.mjs",
+    "verify": "npm run format:check && npm run build && npm run test:memory && npm run test:catalog && git diff --check",
+    "preview:local": "node scripts/preview-local.mjs",
+    "qa:setup": "npm install --prefix .tmp/qa --no-audit --no-fund --ignore-scripts playwright@1.58.2 && node .tmp/qa/node_modules/playwright/cli.js install chromium",
+    "qa:browser": "node scripts/qa-browser.mjs"
   },
   "devDependencies": {
     "@types/node": "^25.6.0",
